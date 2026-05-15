@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>गोकुल स्वीट्स | QR Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__badge">QR Menu</div>
+    <h1>गोकुल स्वीट्स</h1>
+    <p>शुद्धता और स्वाद का भरोसा</p>
+  </header>
+
+  <main class="container">
+    <section class="search-card" aria-labelledby="menu-title">
+      <div>
+        <p class="eyebrow">आज का मेन्यू</p>
+        <h2 id="menu-title">अपना पसंदीदा स्वाद चुनें</h2>
+      </div>
+      <label for="searchInput" class="sr-only">मेन्यू आइटम खोजें</label>
+      <input type="search" id="searchInput" placeholder="मिठाई, चाय, समोसा खोजें...">
+    </section>
+
+    <nav class="category-filters" aria-label="मेन्यू श्रेणियां">
+      <button class="filter-btn active" data-category="all">सभी</button>
+      <button class="filter-btn" data-category="मिठाई">मिठाई</button>
+      <button class="filter-btn" data-category="नाश्ता">नाश्ता</button>
+      <button class="filter-btn" data-category="फास्ट फूड">फास्ट फूड</button>
+      <button class="filter-btn" data-category="पेय पदार्थ">पेय पदार्थ</button>
+    </nav>
+
+    <section class="menu-grid" id="menuGrid" aria-live="polite"></section>
+    <p class="empty-message" id="emptyMessage">कोई आइटम नहीं मिला। कृपया दूसरा शब्द खोजें।</p>
+
+    <a class="whatsapp-btn" href="https://wa.me/919999999999?text=Namaste%20Gokul%20Sweets%2C%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener">
+      WhatsApp पर ऑर्डर करें
+    </a>
+
+    <section class="info-grid">
+      <article class="info-card">
+        <span class="info-icon">🕘</span>
+        <div>
+          <h3>Shop Timing</h3>
+          <p>सुबह 8:00 बजे से रात 10:00 बजे तक</p>
+          <p>हर दिन खुला</p>
+        </div>
+      </article>
+      <article class="info-card">
+        <span class="info-icon">📍</span>
+        <div>
+          <h3>Address</h3>
+          <p>मुख्य बाजार, गोकुल चौक</p>
+          <p>आपका शहर, भारत</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>धन्यवाद! फिर पधारिए 🙏</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
